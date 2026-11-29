@@ -13,4 +13,3 @@ This project demonstrates Git and GitHub.
 # Week-2-Version-Control
 A project demonstrating Git, GitHub, version control, branching and repository management.
 >>>>>>> 7a7593fb863ab89205a15fe148cae75bdb8a01df
-This is the main branch update.
